@@ -1,0 +1,126 @@
+{
+  "project_info": {
+    "project_number": "893168424534",
+    "project_id": "encore-medlabs-app",
+    "storage_bucket": "encore-medlabs-app.appspot.com"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:893168424534:android:a6df8d326b18de05c14df7",
+        "android_client_info": {
+          "package_name": "com.encore.encore_medlabs_apps"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "893168424534-l2gfvmv5h8m8mgjekurej1s5n0brc857.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.encore.encore_medlabs_apps",
+            "certificate_hash": "483d969e2522774a4f3157ca19b405766a1fe1ff"
+          }
+        },
+        {
+          "client_id": "893168424534-5ginu0h5lib2046mv2afme90oi5u8uri.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyChVc061f1qO4D1zGhYeAEWRPHc_t9ncNM"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "893168424534-5ginu0h5lib2046mv2afme90oi5u8uri.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "893168424534-720ft658501p6v7mmiht23v83kgt84su.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "com.example.encoreMedlabs.RunnerTests"
+              }
+            }
+          ]
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:893168424534:android:1a1e59faf7175a9bc14df7",
+        "android_client_info": {
+          "package_name": "com.example.encore_vendor"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "893168424534-5ginu0h5lib2046mv2afme90oi5u8uri.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyChVc061f1qO4D1zGhYeAEWRPHc_t9ncNM"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "893168424534-5ginu0h5lib2046mv2afme90oi5u8uri.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "893168424534-720ft658501p6v7mmiht23v83kgt84su.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "com.example.encoreMedlabs.RunnerTests"
+              }
+            }
+          ]
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:893168424534:android:2d34b17e80207e82c14df7",
+        "android_client_info": {
+          "package_name": "com.example.encore_vendor_2"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "893168424534-5ginu0h5lib2046mv2afme90oi5u8uri.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyChVc061f1qO4D1zGhYeAEWRPHc_t9ncNM"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "893168424534-5ginu0h5lib2046mv2afme90oi5u8uri.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "893168424534-720ft658501p6v7mmiht23v83kgt84su.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "com.example.encoreMedlabs.RunnerTests"
+              }
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
